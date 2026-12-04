@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Финансы — политика конфиденциальности</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1d2b24; }
+    .muted { color: #5b6b63; }
+    a { color: #1f7a52; }
+  </style>
+</head>
+<body>
+  <p><a href="./">← Финансы</a></p>
+  <h1>Политика конфиденциальности</h1>
+  <p class="muted">Действует с 4 декабря 2026 года</p>
+
+  <h2>Какие данные обрабатываются</h2>
+  <p>Приложение хранит то, что вводит сам пользователь: траты, доходы, категории, лимиты, цели и настройки.
+    Эти данные лежат на устройстве пользователя.</p>
+
+  <h2>Google Drive</h2>
+  <ul>
+    <li>Если пользователь сам включает синхронизацию, приложение запрашивает доступ <code>drive.file</code>:
+      только к файлам, которые оно создало само. Остальные файлы на Диске приложению не видны.</li>
+    <li>Приложение создаёт один файл и хранит в нём данные учёта, зашифрованные паролем пользователя (AES-256-GCM).
+      Пароль никуда не отправляется. Без пароля прочитать файл нельзя.</li>
+    <li>Данные из Google API используются только для синхронизации устройств самого пользователя.</li>
+  </ul>
+
+  <h2>Кому передаются данные</h2>
+  <p>Никому. У приложения нет своего сервера, рекламы и аналитики. Разработчик не получает данных пользователя.
+    Данные передаются только между устройством пользователя и его собственным Google Drive.</p>
+
+  <h2>Как отозвать доступ и удалить данные</h2>
+  <ul>
+    <li>Отключить синхронизацию: «Настройки → Синхронизация → Отключить на этом устройстве».</li>
+    <li>Отозвать доступ к Google: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Удалить облачную копию: удалить файл «Финансы — синхронизация.bin» на Google Drive.</li>
+    <li>Удалить данные на устройстве: удалить приложение.</li>
+  </ul>
+
+  <h2>Google API Services User Data Policy</h2>
+  <p>Использование и передача приложением информации, полученной от Google API, соответствуют
+    <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+    включая требования Limited Use.</p>
+  <p class="muted" lang="en">Finansy's use and transfer of information received from Google APIs adheres to the
+    Google API Services User Data Policy, including the Limited Use requirements. The app requests only the
+    drive.file scope, stores one end-to-end encrypted file in the user's own Drive, and shares no data with anyone.</p>
+</body>
+</html>
